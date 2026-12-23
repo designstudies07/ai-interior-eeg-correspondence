@@ -14,8 +14,8 @@ participant saw the four images of one group for 15 s each after a 15-s eyes-clo
 | C | Kling AI | ChatGPT |
 | D | Kling AI | DeepSeek |
 
-Target categories: LVLA = low valence–low arousal (image 1), HVLA = high valence–low arousal (2), LVHA = low valence–high arousal
-(3), HVHA = high valence–high arousal (4).
+Target categories (valence negative or positive, arousal low or high): NVLA = negative valence–low arousal (image 1), PVLA = positive valence–low arousal (2), NVHA = negative valence–high arousal
+(3), PVHA = positive valence–high arousal (4).
 
 ## Repository contents
 

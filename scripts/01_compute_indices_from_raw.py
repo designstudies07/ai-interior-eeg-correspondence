@@ -11,9 +11,9 @@ Processing (Sections 2.8-2.10 of the manuscript):
   * Band powers (Delta, Theta, Alpha, Beta, Gamma at TP9, AF7, AF8, TP10) are log10 values. Cells stored as text with
     dot-separated digit groups (e.g. '1.436.883.313.401.880') correspond to absolute values >= 1 and are decoded by placing the
     decimal point after the first digit.
-  * Segments are taken from the 'Elements' column: Previous = eyes-closed baseline, 1-4 = LVLA, HVLA, LVHA, HVHA. If a
+  * Segments are taken from the 'Elements' column: Previous = eyes-closed baseline, 1-4 = NVLA, PVLA, NVHA, PVHA. If a
     recording with presentation order 4321 is labelled 1-2-3-4 in time, the labels are serial positions and are mapped to
-    categories (1->HVHA, 2->LVHA, 3->HVLA, 4->LVLA).
+    categories (1->PVHA, 2->NVHA, 3->PVLA, 4->NVLA).
   * Consecutive duplicate rows (written when no new packet arrives) are removed; n_valid = rows without missing band values.
   * Indices on linear power (10**x): FAA = ln(mean alpha AF8) - ln(mean alpha AF7); arousal = mean over the four channels of
     mean beta / (mean alpha + mean theta). Segments with < 3 valid rows get no index; the analyses use >= 15.
@@ -35,7 +35,7 @@ import pandas as pd
 from common import ROOT
 
 SEG = ["Previous", "1", "2", "3", "4"]
-NAME = {"Previous": "baseline", "1": "LVLA", "2": "HVLA", "3": "LVHA", "4": "HVHA"}
+NAME = {"Previous": "baseline", "1": "NVLA", "2": "PVLA", "3": "NVHA", "4": "PVHA"}
 CH = ["TP9", "AF7", "AF8", "TP10"]
 BANDS5 = ["Delta", "Theta", "Alpha", "Beta", "Gamma"]
 FLIP = {"1": "4", "2": "3", "3": "2", "4": "1"}

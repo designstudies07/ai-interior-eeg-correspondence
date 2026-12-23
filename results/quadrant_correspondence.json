@@ -15,28 +15,28 @@
    "p": 0.8257
   },
   "by_category": {
-   "LVLA": {
+   "NVLA": {
     "hits": 14,
     "of": 84,
     "rate": 0.167,
     "chance_rate": 0.155,
     "p": 0.4045
    },
-   "HVLA": {
+   "PVLA": {
     "hits": 8,
     "of": 84,
     "rate": 0.095,
     "chance_rate": 0.131,
     "p": 0.9529
    },
-   "LVHA": {
+   "NVHA": {
     "hits": 34,
     "of": 84,
     "rate": 0.405,
     "chance_rate": 0.393,
     "p": 0.4392
    },
-   "HVHA": {
+   "PVHA": {
     "hits": 23,
     "of": 84,
     "rate": 0.274,
@@ -75,67 +75,67 @@
    }
   },
   "by_group_category": {
-   "A_LVLA": {
+   "A_NVLA": {
     "hits": 3,
     "of": 20
    },
-   "A_HVLA": {
+   "A_PVLA": {
     "hits": 2,
     "of": 20
    },
-   "A_LVHA": {
+   "A_NVHA": {
     "hits": 8,
     "of": 20
    },
-   "A_HVHA": {
+   "A_PVHA": {
     "hits": 6,
     "of": 20
    },
-   "B_LVLA": {
+   "B_NVLA": {
     "hits": 6,
     "of": 22
    },
-   "B_HVLA": {
+   "B_PVLA": {
     "hits": 3,
     "of": 22
    },
-   "B_LVHA": {
+   "B_NVHA": {
     "hits": 6,
     "of": 22
    },
-   "B_HVHA": {
+   "B_PVHA": {
     "hits": 4,
     "of": 22
    },
-   "C_LVLA": {
+   "C_NVLA": {
     "hits": 0,
     "of": 21
    },
-   "C_HVLA": {
+   "C_PVLA": {
     "hits": 3,
     "of": 21
    },
-   "C_LVHA": {
+   "C_NVHA": {
     "hits": 9,
     "of": 21
    },
-   "C_HVHA": {
+   "C_PVHA": {
     "hits": 6,
     "of": 21
    },
-   "D_LVLA": {
+   "D_NVLA": {
     "hits": 5,
     "of": 21
    },
-   "D_HVLA": {
+   "D_PVLA": {
     "hits": 0,
     "of": 21
    },
-   "D_LVHA": {
+   "D_NVHA": {
     "hits": 11,
     "of": 21
    },
-   "D_HVHA": {
+   "D_PVHA": {
     "hits": 7,
     "of": 21
    }
@@ -164,28 +164,28 @@
    "p": 0.8099
   },
   "by_category": {
-   "LVLA": {
+   "NVLA": {
     "hits": 15,
     "of": 84,
     "rate": 0.179,
     "chance_rate": 0.241,
     "p": 0.9481
    },
-   "HVLA": {
+   "PVLA": {
     "hits": 17,
     "of": 84,
     "rate": 0.202,
     "chance_rate": 0.267,
     "p": 0.9507
    },
-   "LVHA": {
+   "NVHA": {
     "hits": 31,
     "of": 84,
     "rate": 0.369,
     "chance_rate": 0.278,
     "p": 0.0344
    },
-   "HVHA": {
+   "PVHA": {
     "hits": 14,
     "of": 84,
     "rate": 0.167,
@@ -224,67 +224,67 @@
    }
   },
   "by_group_category": {
-   "A_LVLA": {
+   "A_NVLA": {
     "hits": 2,
     "of": 20
    },
-   "A_HVLA": {
+   "A_PVLA": {
     "hits": 1,
     "of": 20
    },
-   "A_LVHA": {
+   "A_NVHA": {
     "hits": 7,
     "of": 20
    },
-   "A_HVHA": {
+   "A_PVHA": {
     "hits": 4,
     "of": 20
    },
-   "B_LVLA": {
+   "B_NVLA": {
     "hits": 3,
     "of": 22
    },
-   "B_HVLA": {
+   "B_PVLA": {
     "hits": 5,
     "of": 22
    },
-   "B_LVHA": {
+   "B_NVHA": {
     "hits": 7,
     "of": 22
    },
-   "B_HVHA": {
+   "B_PVHA": {
     "hits": 3,
     "of": 22
    },
-   "C_LVLA": {
+   "C_NVLA": {
     "hits": 2,
     "of": 21
    },
-   "C_HVLA": {
+   "C_PVLA": {
     "hits": 8,
     "of": 21
    },
-   "C_LVHA": {
+   "C_NVHA": {
     "hits": 7,
     "of": 21
    },
-   "C_HVHA": {
+   "C_PVHA": {
     "hits": 3,
     "of": 21
    },
-   "D_LVLA": {
+   "D_NVLA": {
     "hits": 8,
     "of": 21
    },
-   "D_HVLA": {
+   "D_PVLA": {
     "hits": 3,
     "of": 21
    },
-   "D_LVHA": {
+   "D_NVHA": {
     "hits": 10,
     "of": 21
    },
-   "D_HVHA": {
+   "D_PVHA": {
     "hits": 4,
     "of": 21
    }

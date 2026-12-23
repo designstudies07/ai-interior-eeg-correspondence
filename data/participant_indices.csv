@@ -1,4 +1,4 @@
-participant_id,group,platform,prompt_source,sex,presentation_order,group_reassigned,order_from_study_records,labels_mapped_from_position,text_cells_decoded,n_valid_baseline,faa_baseline,arousal_baseline,n_valid_LVLA,faa_LVLA,arousal_LVLA,n_valid_HVLA,faa_HVLA,arousal_HVLA,n_valid_LVHA,faa_LVHA,arousal_LVHA,n_valid_HVHA,faa_HVHA,arousal_HVHA
+participant_id,group,platform,prompt_source,sex,presentation_order,group_reassigned,order_from_study_records,labels_mapped_from_position,text_cells_decoded,n_valid_baseline,faa_baseline,arousal_baseline,n_valid_NVLA,faa_NVLA,arousal_NVLA,n_valid_PVLA,faa_PVLA,arousal_PVLA,n_valid_NVHA,faa_NVHA,arousal_NVHA,n_valid_PVHA,faa_PVHA,arousal_PVHA
 A01,A,MidJourney,ChatGPT,F,4321,False,False,False,300,30,0.043513,0.575512,30,0.145872,0.75482,28,0.080324,0.687009,29,0.164529,0.579532,32,0.001887,0.550012
 A02,A,MidJourney,ChatGPT,F,1234,False,False,False,569,9,-0.376945,0.239212,20,-0.241543,0.504308,22,-0.207748,0.481652,30,0.183558,0.622255,25,-0.128412,0.564873
 A03,A,MidJourney,ChatGPT,F,4321,False,False,False,358,27,-0.239445,0.195972,29,-0.059752,0.292364,30,0.186815,0.342772,27,-0.474574,0.246753,27,-0.457295,0.41517

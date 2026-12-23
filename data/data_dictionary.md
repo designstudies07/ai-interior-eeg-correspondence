@@ -9,7 +9,7 @@
 | `platform` | Image generator: MidJourney (A, B) or Kling AI (C, D) |
 | `prompt_source` | Language model that generated the prompts: ChatGPT (A, C) or DeepSeek (B, D) |
 | `sex` | F or M |
-| `presentation_order` | 1234 (LVLA, HVLA, LVHA, HVHA) or 4321 (reverse) |
+| `presentation_order` | 1234 (NVLA, PVLA, NVHA, PVHA) or 4321 (reverse) |
 | `group_reassigned` | TRUE if the recording had been filed under another group and was reassigned from the study records |
 | `order_from_study_records` | TRUE if the presentation order in the file name was wrong and was taken from the study records |
 | `labels_mapped_from_position` | TRUE if the in-file segment labels were serial positions and were mapped to categories |
@@ -18,7 +18,7 @@
 | `faa_<segment>` | Frontal alpha asymmetry, ln(alpha AF8) − ln(alpha AF7), on linear power; empty = not computable or electrode drop-out |
 | `arousal_<segment>` | Mean over TP9, AF7, AF8, TP10 of beta / (alpha + theta) on linear power; empty = not computable or electrode drop-out |
 
-`<segment>` is `baseline` (15-s eyes-closed rest), `LVLA`, `HVLA`, `LVHA`, or `HVHA` (15-s viewing of the image of that target
+`<segment>` is `baseline` (15-s eyes-closed rest), `NVLA`, `PVLA`, `NVHA`, or `PVHA` (15-s viewing of the image of that target
 category). Change scores used in the analyses: ΔValence = faa_<category> − faa_baseline;
 ΔArousal = (arousal_<category> − arousal_baseline) / arousal_baseline.
 
@@ -36,7 +36,7 @@ category). Change scores used in the analyses: ΔValence = faa_<category> − fa
 |---|---|
 | `band` | Theta, Alpha, or Beta |
 | `site` | Frontal (AF7/AF8) or Temporal (TP9/TP10) |
-| `seg` | Baseline, LVLA, HVLA, LVHA, HVHA |
+| `seg` | Baseline, NVLA, PVLA, NVHA, PVHA |
 | `mean`, `std`, `count` | Mean, standard deviation, and number of participants of the per-participant mean log10 band power |
 
 ## manifest_template.csv

@@ -21,8 +21,8 @@ from scipy import stats
 rec = load_indices()
 OUT = ROOT / "results"
 OUT.mkdir(parents=True, exist_ok=True)
-ORDER = ["LVLA", "HVLA", "LVHA", "HVHA"]
-KEY = {"LVLA": "1", "HVLA": "2", "LVHA": "3", "HVHA": "4"}
+ORDER = ["NVLA", "PVLA", "NVHA", "PVHA"]
+KEY = {"NVLA": "1", "PVLA": "2", "NVHA": "3", "PVHA": "4"}
 GRP = {"E": "A", "G": "B", "I": "C", "K": "D"}
 MINROWS = 15
 rec["group"] = rec["label"].map(GRP)
@@ -104,9 +104,9 @@ def ols_tests(y, X_cols, df):
 anova = {}
 for d, name in (("v", "valence"), ("a", "arousal")):
     sub = rec.copy()
-    sub["c_val"] = (sub[f"{d}_HVLA"] + sub[f"{d}_HVHA"] - sub[f"{d}_LVLA"] - sub[f"{d}_LVHA"]) / 2
-    sub["c_aro"] = (sub[f"{d}_LVHA"] + sub[f"{d}_HVHA"] - sub[f"{d}_LVLA"] - sub[f"{d}_HVLA"]) / 2
-    sub["c_int"] = (sub[f"{d}_LVLA"] + sub[f"{d}_HVHA"] - sub[f"{d}_HVLA"] - sub[f"{d}_LVHA"]) / 2
+    sub["c_val"] = (sub[f"{d}_PVLA"] + sub[f"{d}_PVHA"] - sub[f"{d}_NVLA"] - sub[f"{d}_NVHA"]) / 2
+    sub["c_aro"] = (sub[f"{d}_NVHA"] + sub[f"{d}_PVHA"] - sub[f"{d}_NVLA"] - sub[f"{d}_PVLA"]) / 2
+    sub["c_int"] = (sub[f"{d}_NVLA"] + sub[f"{d}_PVHA"] - sub[f"{d}_PVLA"] - sub[f"{d}_NVHA"]) / 2
     sub["grand"] = sub[[f"{d}_{c}" for c in ORDER]].mean(axis=1, skipna=False)
     res = {}
     for c in ("c_val", "c_aro", "c_int", "grand"):
@@ -124,7 +124,7 @@ R["cat_means"] = {name: {c: [float(rec[f"{d}_{c}"].mean()), float(rec[f"{d}_{c}"
                   for d, name in (("v", "valence"), ("a", "arousal"))}
 
 # ---------- Fig. 4 distances (group means vs target coordinates) ----------
-TGT = {"LVLA": (-1, -1), "HVLA": (1, -1), "LVHA": (-1, 1), "HVHA": (1, 1)}
+TGT = {"NVLA": (-1, -1), "PVLA": (1, -1), "NVHA": (-1, 1), "PVHA": (1, 1)}
 f4 = []
 for g in "ABCD":
     for cat in ORDER:

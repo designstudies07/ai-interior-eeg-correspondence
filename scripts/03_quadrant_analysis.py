@@ -17,7 +17,7 @@ from common import ROOT, load_indices
 
 d = load_indices()
 d["group"] = d["label"].map({"E": "A", "G": "B", "I": "C", "K": "D"})
-CAT = ["LVLA", "HVLA", "LVHA", "HVHA"]
+CAT = ["NVLA", "PVLA", "NVHA", "PVHA"]
 TV = np.array([-1, 1, -1, 1])
 TA = np.array([-1, -1, 1, 1])
 ok_b = d.valid_Previous >= 15
